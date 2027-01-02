@@ -13,6 +13,7 @@ public import Functoriality.Dual.PinnedAction
 public import Functoriality.Dual.PinnedIso
 public import Functoriality.Dual.PinnedIsoExistence
 public import Functoriality.Dual.Transport
+public import Functoriality.Dual.WeilJordanFactors
 public import Functoriality.FunctionField.Adele
 public import Functoriality.FunctionField.Basic
 public import Functoriality.GoodPlaces
